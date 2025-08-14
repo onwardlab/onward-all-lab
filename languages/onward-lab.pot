@@ -1,0 +1,162 @@
+# Copyright (C) 2023 OnwardLab
+# This file is distributed under the MIT license.
+msgid ""
+msgstr ""
+"Project-Id-Version: Onward Lab 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/onwardlab/onward-lab/issues\n"
+"POT-Creation-Date: 2023-08-14T10:00:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: WP-CLI 2.7.1\n"
+"X-Domain: onward-lab\n"
+
+#. Plugin Name of the plugin
+msgid "Onward Lab"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://github.com/onwardlab/onward-lab"
+msgstr ""
+
+#. Description of the plugin
+msgid "A WordPress plugin with conditional settings and CDN loading."
+msgstr ""
+
+#. Author of the plugin
+msgid "OnwardLab"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://github.com/onwardlab"
+msgstr ""
+
+#: includes/class-admin-menu.php:45
+#: includes/class-admin-menu.php:46
+msgid "Lab"
+msgstr ""
+
+#: includes/class-admin-menu.php:56
+#: includes/class-admin-menu.php:57
+msgid "Intro"
+msgstr ""
+
+#: includes/class-admin-menu.php:67
+#: includes/class-admin-menu.php:68
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin-menu.php:101
+msgid "Welcome to Onward Lab"
+msgstr ""
+
+#: includes/class-admin-menu.php:102
+msgid "Onward Lab is a WordPress plugin that provides conditional settings and CDN loading capabilities."
+msgstr ""
+
+#: includes/class-admin-menu.php:103
+msgid "With this plugin, you can:"
+msgstr ""
+
+#: includes/class-admin-menu.php:105
+msgid "Enable or disable all functionality with a master switch"
+msgstr ""
+
+#: includes/class-admin-menu.php:106
+msgid "Choose between jQuery or Lenis mode"
+msgstr ""
+
+#: includes/class-admin-menu.php:107
+msgid "Configure selectors, events, and messages for each mode"
+msgstr ""
+
+#: includes/class-admin-menu.php:109
+msgid "To get started, visit the Settings page to configure the plugin."
+msgstr ""
+
+#: includes/class-admin-menu.php:112
+msgid "Go to Settings"
+msgstr ""
+
+#: includes/class-settings.php:59
+msgid "General Settings"
+msgstr ""
+
+#: includes/class-settings.php:67
+msgid "Enable Plugin"
+msgstr ""
+
+#: includes/class-settings.php:76
+msgid "Mode"
+msgstr ""
+
+#: includes/class-settings.php:85
+msgid "jQuery Settings"
+msgstr ""
+
+#: includes/class-settings.php:94
+msgid "Lenis Settings"
+msgstr ""
+
+#: includes/class-settings.php:159
+msgid "Configure the plugin settings below."
+msgstr ""
+
+#: includes/class-settings.php:173
+msgid "Enable all plugin functionality"
+msgstr ""
+
+#: includes/class-settings.php:176
+msgid "When disabled, no scripts will be loaded on the frontend."
+msgstr ""
+
+#: includes/class-settings.php:192
+msgid "None"
+msgstr ""
+
+#: includes/class-settings.php:193
+msgid "jQuery"
+msgstr ""
+
+#: includes/class-settings.php:194
+msgid "Lenis"
+msgstr ""
+
+#: includes/class-settings.php:197
+msgid "Select the mode to use for the plugin."
+msgstr ""
+
+#: includes/class-settings.php:217
+#: includes/class-settings.php:254
+msgid "Selector:"
+msgstr ""
+
+#: includes/class-settings.php:219
+#: includes/class-settings.php:256
+msgid "CSS selector for elements to attach the event to (e.g., .my-button, #my-element)."
+msgstr ""
+
+#: includes/class-settings.php:224
+#: includes/class-settings.php:261
+msgid "Event:"
+msgstr ""
+
+#: includes/class-settings.php:226
+#: includes/class-settings.php:263
+msgid "Event name to listen for (e.g., click, mouseover, keyup)."
+msgstr ""
+
+#: includes/class-settings.php:231
+#: includes/class-settings.php:268
+msgid "Message:"
+msgstr ""
+
+#: includes/class-settings.php:233
+#: includes/class-settings.php:270
+msgid "Message to display when the event is triggered."
+msgstr ""
+
